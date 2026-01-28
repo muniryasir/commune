@@ -1,0 +1,29 @@
+{
+  "appId": "com.bluelionguides.commune",
+  "appName": "Commune",
+  "webDir": "www",
+  
+  "server": {
+    "url": "https://your-website-url.com",
+    "cleartext": false,
+    "hostname": "app.localhost",
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#FFFFFF"
+    },
+    "StatusBar": {
+      "style": "DEFAULT"
+    }
+  },
+  
+  "allowNavigation": [
+    "https://studio.bluelionguides.com/en/the-paris-commune/",
+    "*.studio.bluelionguides.com/en/the-paris-commune/"
+  ]
+}
