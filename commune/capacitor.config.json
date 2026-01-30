@@ -4,7 +4,7 @@
   "webDir": "www",
   
   "server": {
-    "url": "https://your-website-url.com",
+    "url": "https://studio.bluelionguides.com/en/the-paris-commune/",
     "cleartext": false,
     "hostname": "app.localhost",
     "androidScheme": "https",
