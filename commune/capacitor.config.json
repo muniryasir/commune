@@ -4,7 +4,7 @@
   "webDir": "www",
   
   "server": {
-    "url": "https://studio.bluelionguides.com/en/the-paris-commune/",
+    "url": "https://parcours.commune1871.org/",
     "cleartext": false,
     "hostname": "app.localhost",
     "androidScheme": "https",
@@ -23,7 +23,6 @@
   },
   
   "allowNavigation": [
-    "https://studio.bluelionguides.com/en/the-paris-commune/",
-    "*.studio.bluelionguides.com/en/the-paris-commune/"
+    "https://parcours.commune1871.org/"
   ]
 }
